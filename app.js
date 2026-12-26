@@ -1,5 +1,6 @@
 
 const express = require("express");
+const cors = require("cors");
 
 const app = express();
 
@@ -10,6 +11,13 @@ const borrowRoutes = require("./routes/borrowRoute");
 const fineRoutes = require("./routes/fineRoute");
 const dashboardRoutes = require("./routes/dashboardRoute");
 const reservationRoutes = require("./routes/reservationRoute");
+
+app.use(cors({
+    origin: [
+        "http://localhost:5173",
+        process.env.CLIENT_URL
+    ].filter(Boolean)
+}));
 
 app.use(express.json());
 
