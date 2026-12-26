@@ -1,0 +1,19 @@
+
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48" width="48" height="48">
+  <defs>
+    <linearGradient id="bookColor" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#863bff"/>
+      <stop offset="100%" stop-color="#47bfff"/>
+    </linearGradient>
+  </defs>
+  <rect width="48" height="48" rx="12" fill="#f3edff"/>
+  <path d="M24 16 C18 10 10 11 7 13 V36 C13 33 19 34 24 40 Z"
+        fill="url(#bookColor)"/>
+  <path d="M24 16 C30 10 38 11 41 13 V36 C35 33 29 34 24 40 Z"
+        fill="#863bff"/>
+  <path d="M24 16 V40" stroke="#ffffff" stroke-width="2"/>
+  <path d="M11 18 C15 17 18 18 20 20 M11 24 C15 23 18 24 20 26"
+        stroke="#ffffff" stroke-width="1.5" fill="none" stroke-linecap="round"/>
+  <path d="M28 20 C31 18 34 17 37 18 M28 26 C31 24 34 23 37 24"
+        stroke="#ffffff" stroke-width="1.5" fill="none" stroke-linecap="round"/>
+</svg>
